@@ -1,16 +1,51 @@
-## Hi there 👋
+Hi there, I'm Rohit Bhosale 👋
 
-<!--
-**Rohit73245/Rohit73245** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech Computer Science and Engineering Student | Aspiring Full-Stack Developer
 
-Here are some ideas to get you started:
+I'm a Computer Science student at Sanjivani University, passionate about software development, backend engineering, and building practical applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Pursuing B.Tech in Computer Science and Engineering (2024–2028).
+- 💻 Interested in Full-Stack Development and Software Engineering.
+- 🏏 Currently developing a Cricket Auction Management Platform.
+- ☁️ SAP Certified – Joule Studio Developer.
+- 🌱 Continuously learning and improving my development skills.
+
+🛠️ Technical Skills
+
+Frontend: Angular, TypeScript, JavaScript
+
+Backend: Node.js, NestJS, REST APIs
+
+Database & ORM: PostgreSQL, Prisma
+
+Programming: C++, Python, Java
+
+Tools: Git, GitHub
+
+AI & SAP: SAP Joule Studio, AI Agents, Generative AI
+
+🚀 Featured Project
+
+Cricket Auction Management Platform
+
+A full-stack web application currently under development, focused on managing cricket player auctions, teams, player pools, auction configurations, and bidding workflows.
+
+Tech Stack: Angular | TypeScript | Node.js | NestJS | PostgreSQL | Prisma
+
+🔗 [View Project on GitHub](https://github.com/Rohit73245/Cricket-Auction)
+
+🏆 Certifications
+
+- SAP Certified – Joule Studio Developer
+- Artificial Intelligence (AI) for Management – NPTEL
+- Acquiring Data – Accenture AI ASCEND
+- Exploratory Data Analysis – Accenture AI ASCEND
+
+🤝 Connect With Me
+
+- LinkedIn: [Rohit Bhosale](https://www.linkedin.com/in/rohit-bhosale-4a64053a7/)
+- GitHub: [@Rohit73245](https://github.com/Rohit73245)
+
+---
+
+⭐ Thanks for visiting my profile!
