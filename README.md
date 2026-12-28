@@ -36,15 +36,15 @@ Tech Stack: Angular | TypeScript | Node.js | NestJS | PostgreSQL | Prisma
 
 🏆 Certifications
 
-- SAP Certified – Joule Studio Developer
-- Artificial Intelligence (AI) for Management – NPTEL
-- Acquiring Data – Accenture AI ASCEND
-- Exploratory Data Analysis – Accenture AI ASCEND
+- [SAP Certified – Joule Studio Developer](https://www.credly.com/badges/198e60d3-7d26-4ba6-8f88-6268725e6958)
+- [Artificial Intelligence (AI) for Management – NPTEL](https://nptel.ac.in/noc/E_Certificate/NOC26CS10S25110057004822340)
+- Acquiring Data (Level 1 – AI Fundamentals of AI ASCEND) – Accenture
+- Exploratory Data Analysis (Level 2 – AI Ready of AI ASCEND) – Accenture
 
 🤝 Connect With Me
 
-- LinkedIn: [Rohit Bhosale](https://www.linkedin.com/in/rohit-bhosale-4a64053a7/)
-- GitHub: [@Rohit73245](https://github.com/Rohit73245)
+- **LinkedIn:** [Rohit Bhosale](https://www.linkedin.com/in/rohit-bhosale-4a64053a7/)
+- **GitHub:** [@Rohit73245](https://github.com/Rohit73245)
 
 ---
 
